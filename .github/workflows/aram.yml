@@ -2,6 +2,8 @@
 name: aram
 
 on:
+  schedule:
+    - cron: '30 1,8,15 * * *'
   workflow_dispatch:
 
 concurrency:
