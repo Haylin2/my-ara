@@ -45,9 +45,9 @@
   },
   "agent:main:telegram:dm:100651143": {
     "session_key": "agent:main:telegram:dm:100651143",
-    "session_id": "20261104_134724_04407579",
-    "created_at": "2026-11-04T13:47:24.303000",
-    "updated_at": "2026-11-04T13:47:24.303000",
+    "session_id": "20261207_151155_aba20ac2",
+    "created_at": "2026-12-07T15:11:55.776009",
+    "updated_at": "2026-12-07T15:11:55.776009",
     "display_name": "M A",
     "platform": "telegram",
     "chat_type": "dm",
@@ -83,7 +83,7 @@
       "user_name": "M A",
       "thread_id": null,
       "chat_topic": null,
-      "message_id": "627"
+      "message_id": "646"
     }
   }
 }
