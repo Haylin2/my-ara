@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-24T21:30:31.544229",
+  "updated_at": "2026-12-25T13:36:06.054614",
   "platforms": {
     "telegram": [
+      {
+        "id": "-1004376120571",
+        "name": "گروه تیم",
+        "type": "group",
+        "thread_id": null
+      },
       {
         "id": "100651143",
         "name": "M A",
